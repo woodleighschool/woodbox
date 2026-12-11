@@ -24,7 +24,7 @@ struct CompnowClientTests {
   )
 
   @Test("HTTP success carrying messages is a failure")
-  func rejectsMessages() async throws {
+  func rejectsMessages() async {
     let client = client(responding: #"{"messages":["Invalid API Key format."]}"#)
 
     let testError = await #expect(throws: IntegrationError.self) {
