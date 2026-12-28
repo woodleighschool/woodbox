@@ -1,11 +1,11 @@
-# WoodBox
+# woodbox
 
 [![Release](https://img.shields.io/github/v/release/woodleighschool/WoodBox?display_name=tag&sort=semver)](https://github.com/woodleighschool/WoodBox/releases/latest)
 [![CI](https://github.com/woodleighschool/WoodBox/actions/workflows/ci.yaml/badge.svg?branch=main)](https://github.com/woodleighschool/WoodBox/actions/workflows/ci.yaml)
 ![macOS and iOS 26+](https://img.shields.io/badge/macOS%20%7C%20iOS-26%2B-000000?logo=apple&logoColor=white)
 [![License](https://img.shields.io/github/license/woodleighschool/WoodBox)](https://github.com/woodleighschool/WoodBox/blob/main/LICENSE)
 
-Native iOS and macOS tool for repair intake, device restocking, sale preparation, and device administration.
+WoodBox is a macOS and iOS app for device repair intake, restocking and sale preparation. It looks up assets in Snipe-IT and manages device records in Microsoft Intune and Jamf Pro.
 
 ## 🚀 Usage
 
@@ -15,7 +15,7 @@ Snipe-IT assets are cached for search and device details. Dedupe loads current J
 
 ## 🧑‍💻 Development
 
-Open `WoodBox.xcodeproj` in Xcode and use the shared `WoodBox` scheme, or install the locked command-line tools and use the repository tasks:
+The `WoodBox` scheme builds both apps. The mise tasks target macOS. For shared changes, also build for iOS Simulator in Xcode.
 
 ```bash
 mise install
@@ -24,7 +24,3 @@ mise run lint
 mise run test
 mise run build
 ```
-
-## 📄 License
-
-Licensed under the [GNU General Public License v3.0](LICENSE).
